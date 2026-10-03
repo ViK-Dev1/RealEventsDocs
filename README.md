@@ -17,7 +17,7 @@
 > [!NOTE]
 > 🚧 **Work in progress** — RealEvents is still under active development.
 > As soon as it is ready, a full and extensive documentation will be published in this repository.
-> The source code lives in a private repository.
+> The source code lives in a private repository, available only on request.
 
 ---
 
