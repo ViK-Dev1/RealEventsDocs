@@ -34,4 +34,4 @@ Agencies publish concerts and manage their events and bookings, while users brow
 - **Payments** — pluggable provider: local stub or **Stripe** test mode, with results delivered via webhook
 - **Async notifications** — Redis queues feeding a notification service and an email worker pool that sends responsive HTML confirmation and refund emails
 - **Infrastructure** — Docker, PostgreSQL + PgBouncer, Redis, TimescaleDB, MinIO, n8n, Prometheus and Grafana
-- **Frontend** — Next.js + TypeScript agency dashboard and user platform with a live seat map
+- **Frontend** — Next.js + TypeScript agency dashboard and user platform with a live seat map, styled with Tailwind CSS and enriched with UI libraries such as Radix UI, Lucide icons and Lenis smooth scrolling
